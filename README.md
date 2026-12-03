@@ -1,10 +1,27 @@
-# FitTrack
+# FitTrack – Offline Workout Tracker
+
+A simple workout tracker I built for my own training and shared with friends. About 40 people now use it regularly, all through word of mouth.
 
 > Offline-first fitness tracker built with Flutter. Tracks gym workouts, home bodyweight exercises, timed sessions, and EMOM circuits — all stored locally on device. No accounts, no sync, your data stays on your phone.
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-sqflite-003B57?logo=sqlite&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
+
+## Download
+
+**[⬇️ Download FitTrack-v1.0.apk](https://github.com/AnasCodeVerse/fittrack/releases/latest/download/FitTrack-v1.0.apk)** (Android) · [All releases](https://github.com/AnasCodeVerse/fittrack/releases)
+
+When installing, allow "Install from unknown sources" if your phone asks.
+
+## Logging in
+
+The login is local to your phone (no online account). Use the default login:
+
+- **Username:** `anasx1`
+- **Password:** `fit2025`
+
+Once logged in, you can change these in **Settings → Change credentials**.
 
 ## Features
 
@@ -43,6 +60,7 @@
 | Audio | `audioplayers` |
 | Files | `file_picker`, `share_plus`, `path_provider` |
 | State | Stateful widgets — no external state library |
+| Built with | Claude Code |
 
 ## Architecture Highlights
 
@@ -75,7 +93,7 @@ flutter run
 - Android NDK 27.0.12077973 (pinned in `android/app/build.gradle.kts`)
 - Android SDK 21+
 
-Open `lib/main.dart` to launch. Credentials are set on first launch via the login screen and can be changed in Settings.
+Open `lib/main.dart` to launch. Log in with the default `anasx1` / `fit2025`, then change it in Settings if you like.
 
 ## Project Structure
 
@@ -121,6 +139,11 @@ assets/
 <img src="assets/Screenshots/sleep%20tracking.jpeg" width="200" alt="sleep tracking">
 <img src="assets/Screenshots/notes.jpeg" width="200" alt="notes">
 <img src="assets/Screenshots/settings.jpeg" width="200" alt="settings">
+</p>
+<p>
+<img src="assets/Screenshots/personal%20records.jpeg" width="200" alt="personal records">
+<img src="assets/Screenshots/login.jpeg" width="200" alt="login">
+<img src="assets/Screenshots/change%20credentials.jpeg" width="200" alt="change credentials">
 </p>
 
 ## Development Notes
